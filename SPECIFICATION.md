@@ -68,7 +68,7 @@ Streaming raw 4K/8K video over long-range links consumes excessive power and cre
 
 ---
 
-## 4. Sovereign Cognitive Core (`IRIS` Runtime)
+## 4. Sovereign Cognitive Core (Local SLM Runtime)
 
 ### 4.1 Air-Gapped Local SLM Conductor `[CONCEPT]`
 A quantized Small Language Model (**2B–7B parameters**) executes locally on a dedicated primary compute node with zero dependency on external cloud APIs or ground-control uplinks.
